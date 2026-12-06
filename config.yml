@@ -7,9 +7,8 @@ authors:
   - Graeme Weatherill
   - Laurentiu Danciu
 catalog_doi: 10.5880/GFZ.EMEC.2021.001
-catalog_provider: GFZ
-floatcsep_version: v0.5.1
-pycsep_version: v0.8.0
+floatcsep_version: v0.6.1
+pycsep_version: v0.8.2
 last_run: 2026-07-11T15:02:54
 exp_time: Pseudo-Prospective / Prospective
 license: CC BY 4.0
@@ -19,7 +18,7 @@ time_config:
   end_date: 2022-1-1T00:00:00
 
 region_config:
-  region: region_europe.txt
+  region: region_cells.txt
   mag_min: 4.9
   mag_max: 8.9
   mag_bin: 0.2

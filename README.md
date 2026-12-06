@@ -7,7 +7,7 @@ Prospective and pseudo-prospective evaluation of the earthquake rate models of t
 - **Authors:** Pablo Iturrieta, José A. Bayona, Maximilian J. Werner, Fabrice Cotton, Graeme Weatherill, Laurentiu Danciu
 - **Evaluation catalog:** EMEC ([10.5880/GFZ.EMEC.2021.001](https://doi.org/10.5880/GFZ.EMEC.2021.001)), provided by GFZ
 - **Experiment class:** Pseudo-Prospective / Prospective, Time-Independent
-- **Software:** floatCSEP v0.5.2, pyCSEP v0.8.0
+- **Software:** floatCSEP v0.6.1, pyCSEP v0.8.2
 - **Last run:** 2026-07-11
 - **License:** CC BY 4.0
 
@@ -21,7 +21,7 @@ conda activate testing_eshm20
  Alternatively, in an existing Python 3.12 environment:
 
 ```bash
-pip install floatcsep==0.5.2
+pip install floatcsep==0.6.1
 ```
 
 For an exact reconstruction of the environment install from the lock file instead:
@@ -37,7 +37,8 @@ All commands are run from the repository root and take the experiment configurat
 ```bash
 floatcsep run config.yml          # run the experiment end-to-end from scratch
 floatcsep plot config.yml         # (re-)create figures and this report
-floatcsep view config.yml         # deploy the interactive dashboard
+floatcsep serve config.yml        # serve the interactive dashboard
+floatcsep export config.yml -o site  # write the dashboard as a static site
 floatcsep reproduce config.yml    # re-run and compare against the archived results
 ```
 
@@ -70,7 +71,7 @@ All output is written to the `results/` directory:
 - **End date:** 2022-01-01 00:00:00
 - **Class:** Time-Independent
 - **Magnitude range:** 4.9 ≤ Mw ≤ 8.9
-- **Region:** region_europe.txt
+- **Region:** region_cells.txt (the 116,158 cells shared by all models)
 - **Catalog:** emec_catalog.json
 - **Models:** SEIFA13, FSBG13, ASM13, FSM20@SRU_MU, FSM20@SRU_ML, FSM20@SRU_MA, FSM20@SRL_MU, FSM20@SRL_ML, FSM20@SRL_MA, FSM20@SRA_MU, FSM20@SRA_ML, FSM20@SRA_MA, ASM20@Pareto_Mc_upp, ASM20@Pareto_Mc_mid, ASM20@Pareto_Mc_low, ASM20@TGR_mid_Mmax_upp, ASM20@TGR_mid_Mmax_mid, ASM20@TGR_mid_Mmax_low, ASM20@TGR_lo_Mmax_upp, ASM20@TGR_lo_Mmax_mid, ASM20@TGR_lo_Mmax_low, ASM20@TGR_hi_Mmax_upp, ASM20@TGR_hi_Mmax_mid, ASM20@TGR_hi_Mmax_low
 - **Evaluations:** Poisson_N, Poisson_S, Poisson_M, Poisson_T

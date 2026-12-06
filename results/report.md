@@ -1,5 +1,5 @@
 <div style='overflow:auto;'>
-  <img src='../../../miniforge3/envs/testing_eshm20/lib/python3.12/site-packages/floatcsep/postprocess/artifacts/logo.png' class='figure-img' style='float:right; margin-left:1em; width:130px; height:auto;' />
+  <img src='../../venv061/lib/python3.12/site-packages/floatcsep/postprocess/artifacts/logo.png' class='figure-img' style='float:right; margin-left:1em; width:130px; height:auto;' />
   <h1 style='margin:0;'><a id='experiment_report'></a>Experiment Report</h1>
   <p style='margin:0; font-size:1.6em;'>ESHM20 Testing</p>
 </div>
@@ -20,7 +20,7 @@ This experiment evaluates the performance of earthquake forecast models within a
 - **End date:** 2022-01-01 00:00:00
 - **Class:** Time-Independent
 - **Magnitude range:** 4.9 ≤ Mw ≤ 8.9
-- **Region:** region_europe.txt
+- **Region:** region_cells.txt
 - **Catalog:** emec_catalog.json
 - **Models:** SEIFA13, FSBG13, ASM13, FSM20@SRU_MU, FSM20@SRU_ML, FSM20@SRU_MA, FSM20@SRL_MU, FSM20@SRL_ML, FSM20@SRL_MA, FSM20@SRA_MU, FSM20@SRA_ML, FSM20@SRA_MA, ASM20@Pareto_Mc_upp, ASM20@Pareto_Mc_mid, ASM20@Pareto_Mc_low, ASM20@TGR_mid_Mmax_upp, ASM20@TGR_mid_Mmax_mid, ASM20@TGR_mid_Mmax_low, ASM20@TGR_lo_Mmax_upp, ASM20@TGR_lo_Mmax_mid, ASM20@TGR_lo_Mmax_low, ASM20@TGR_hi_Mmax_upp, ASM20@TGR_hi_Mmax_mid, ASM20@TGR_hi_Mmax_low
 - **Evaluations:** Poisson_N, Poisson_S, Poisson_M, Poisson_T

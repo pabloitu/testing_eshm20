@@ -5,5 +5,5 @@ dependencies:
   - python=3.12
   - pip
   - pip:
-      - floatcsep==0.5.2
-      - pycsep==0.8.0
+      - floatcsep==0.6.1
+      - pycsep==0.8.2

@@ -10,7 +10,7 @@ time_config:
   - - 2015-01-01 00:00:00
     - 2022-01-01 00:00:00
 region_config:
-  region: region_europe.txt
+  region: region_cells.txt
   mag_min: 4.9
   mag_max: 8.9
   mag_bin: 0.2
@@ -165,6 +165,7 @@ models:
     path: eshm_20/asm_ver12e_winGT_fs017_hi_abgrs_maxmag_low.csv
 tests:
 - Poisson_N:
+    type: consistency
     func: csep.core.poisson_evaluations.number_test
     plot_func:
     - csep.plots.plot_consistency_test:
@@ -196,6 +197,7 @@ tests:
           linewidth: 0.5
           capsize: 0
 - Poisson_S:
+    type: consistency
     func_kwargs:
       seed: 23
       num_simulations: 1000
@@ -227,6 +229,7 @@ tests:
           linewidth: 0.5
           capsize: 0
 - Poisson_M:
+    type: consistency
     func_kwargs:
       seed: 23
       num_simulations: 1000
@@ -258,6 +261,7 @@ tests:
           linewidth: 0.5
           capsize: 0
 - Poisson_T:
+    type: comparative
     ref_model: SEIFA13
     func: csep.core.poisson_evaluations.paired_t_test
     plot_func:
