@@ -1,4 +1,5 @@
 name: ESHM20 Testing
+doi: 10.5281/zenodo.21497355
 authors:
   - Pablo Iturrieta
   - José A. Bayona
@@ -54,6 +55,7 @@ postprocess:
     markersize: 6
     markercolor: blue
   dashboard:
+    fair: fair.json
     logos:
       - {path: logos/efehr_logo.png, alt: EFEHR}
       - {path: logos/gfz_logo.png, alt: GFZ}
