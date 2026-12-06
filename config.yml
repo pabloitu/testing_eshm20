@@ -53,3 +53,9 @@ postprocess:
     legend_titlesize: 16
     markersize: 6
     markercolor: blue
+  dashboard:
+    logos:
+      - {path: logos/efehr_logo.png, alt: EFEHR}
+      - {path: logos/gfz_logo.png, alt: GFZ}
+      - {path: logos/ethz_logo.png, alt: ETH Zurich}
+      - {path: logos/csep_logo.png, alt: CSEP, url: "https://cseptesting.org"}
