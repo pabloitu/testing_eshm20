@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21497355.svg)](https://doi.org/10.5281/zenodo.21497355)
 
+**Interactive dashboard:** <https://pabloitu.github.io/testing_eshm20/>
+
 Prospective and pseudo-prospective evaluation of the earthquake rate models of the 2020 European Seismic Hazard Model (ESHM20), carried out with the Collaboratory for the Study of Earthquake Predicability (CSEP) testing framework and the software [floatCSEP](https://github.com/cseptesting/floatcsep).
 
 - **Authors:** Pablo Iturrieta, José A. Bayona, Maximilian J. Werner, Fabrice Cotton, Graeme Weatherill, Laurentiu Danciu
@@ -39,8 +41,10 @@ floatcsep run config.yml          # run the experiment end-to-end from scratch
 floatcsep plot config.yml         # (re-)create figures and this report
 floatcsep serve config.yml        # serve the interactive dashboard
 floatcsep export config.yml -o site  # write the dashboard as a static site
-floatcsep reproduce config.yml    # re-run and compare against the archived results
+floatcsep reproduce results/repr_config.yml  # re-run and compare against the archived results
 ```
+
+The dashboard at <https://pabloitu.github.io/testing_eshm20/> is served by GitHub Pages from the `gh-pages` branch, which holds the output of `floatcsep export config.yml -o site`.
 
 ## Where to find the results
 
@@ -52,7 +56,7 @@ All output is written to the `results/` directory:
   - `catalog/test_catalog.json` — the test catalog used for the evaluations.
   - `evaluations/` — individual test results as JSON.
   - `figures/` — evaluation figures and forecast maps.
-- **Reproducibility:** `floatcsep reproduce config.yml` writes a comparison against these archived results, including a `reproducibility_report.md`.
+- **Reproducibility:** `floatcsep reproduce results/repr_config.yml` writes a comparison against these archived results, including a `reproducibility_report.md`.
 
 ---
 
